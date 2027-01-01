@@ -1,0 +1,28 @@
+# Build and staged runtime output
+/build/
+/dist/
+/out/
+/target/
+*.class
+
+# Local Zombie and BigBrother state
+/zombie.properties
+/block-trust.json
+/bigbrother.json
+/bigbrother-logs/
+/blocks/
+/scripts/
+/delivery.json
+*.log
+*.log.*
+*.jsonl
+hs_err_pid*
+
+# IDE and editor state
+/.idea/
+/.vscode/
+/.nb-gradle/
+/nbproject/private/
+*.iml
+*.swp
+*~

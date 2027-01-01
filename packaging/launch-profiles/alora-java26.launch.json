@@ -1,0 +1,18 @@
+{
+  "java": 26,
+  "modulePatches": [
+    {
+      "module": "java.desktop",
+      "donorJava": 21,
+      "classes": [
+        "java.applet.Applet",
+        "java.applet.Applet$AccessibleApplet",
+        "java.applet.AppletContext",
+        "java.applet.AppletStub",
+        "java.applet.AudioClip"
+      ],
+      "exports": ["java.applet=ALL-UNNAMED"]
+    }
+  ]
+}
+
